@@ -39,3 +39,4 @@ One of the more popular benefits of a higher priced IPTV Service is a working EP
 ## Setup process for IPTV
 Before moving on to the setup guide, I would recommend you view [this short video](https://youtu.be/3KntkO03fQQ?t=318) that will show you how to operate the _TiviMate_ app, which is the best app currently available on the Android TV based platforms.
 
+Follow [this link for the setup guide](https://github.com/dikodahan/dikodahan.github.io/wiki/IPTV-Setup-Guide).
