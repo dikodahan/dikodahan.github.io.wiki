@@ -36,6 +36,15 @@ Some of the higher priced options may provide added benefits such as VOD (Video-
 
 One of the more popular benefits of a higher priced IPTV Service is a working EPG. An EPG or Electronic Program Guide, allows users to lookup programs in advance and search for viewing content. This is a similar guide to those available with a cable box or DISH/Direct TV installment, but for a fraction of the cost!
 
+## DVR - TV Recording
+Setting up recording will be described in the setup guide, however, there are a couple of options to consider, if you are interested in setting this up.
+
+The streaming devices have a very small amount of storage available, therefore, setting up recording will require external storage. I would highly recommend using a NAS (Network Attached Storage) device. A NAS device is can simply be a shared folder on a Windows or Mac PC/laptop. There are plenty of online guides, if you need them, on how to set it up.
+
+A better option is simply having a personal cloud drive at home. It is basically a home NAS hard drive that has built-in support for shared folders and even cloud access to it from anywhere in the world. [Here is one example of such a device](https://www.amazon.com/Buffalo-LinkStation-Private-Storage-Included/dp/B00JKM0A36). Using a single shared folder will work across multiple devices set up for IPTV.
+
+**One important note.** Recording takes an IPTV connection. So, if you want to view while recording, even if it is recording the active channel you are viewing, the recording is one connection while the active viewing is another. In that scenario you need to purchase at least 2 connections.
+
 ## Setup process for IPTV
 Before moving on to the setup guide, I would recommend you view [this short video](https://youtu.be/3KntkO03fQQ?t=318) that will show you how to operate the _TiviMate_ app, which is the best app currently available on the Android TV based platforms.
 
