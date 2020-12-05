@@ -46,6 +46,7 @@ A better option is simply having a personal cloud drive at home. It is basically
 **One important note.** Recording takes an IPTV connection. So, if you want to view while recording, even if it is recording the active channel you are viewing, the recording is one connection while the active viewing is another. In that scenario you need to purchase at least 2 connections.
 
 ## Setup process for IPTV
+<video src="https://www.youtube.com/embed/3KntkO03fQQ?start=318" width="320" height="200" controls preload></video>
 Before moving on to the setup guide, I would recommend you view [this short video](https://youtu.be/3KntkO03fQQ?t=318) that will show you how to operate the _TiviMate_ app, which is the best app currently available on the Android TV based platforms.
 
 Follow [this link for the setup guide](https://github.com/dikodahan/dikodahan.github.io/wiki/IPTV-Setup-Guide).
