@@ -1,4 +1,4 @@
-# Entertainment
+# Entertainment Streaming
 
 | App | Description | Version | Download |
 | --- | --- | :---: | :---: |
@@ -7,7 +7,7 @@
 | <img src="https://od.lk/s/MzZfNDk2NDgwODdf/CinemaHD.png" width="100"> | Cinema HD is another great alternative with a tile view interface with integration to all major services along with regular updates. | v2.3.7.3<br>Jun-11-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTQ2Njk2MTVf/CinemaHD2.3.7.3.apk) |
 | <img src="https://od.lk/s/MzZfNTQ2NDY3MTlf/filmplus.png" width="100"> | Film Plus is yet another great alternative with a tile view interface with integration to all major services along with regular updates. | v1.2.8<br>Jun-4-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTQ3MDEyNzVf/FilmPlus1.2.8.apk) |
 
-# Kids
+# Kids Streaming
 
 | App | Description | Version | Download |
 | --- | --- | :---: | :---: |
@@ -15,6 +15,12 @@
 | <img src="https://od.lk/s/MzZfNTI3ODQzNzNf/kidoodletv.png" width="100"> | Kidoodle TV is an excellent alternative, kids friendly streaming service with multiple age categories and a simple UI for kids to navigate in.<br>**TV edition**. | v2.0.3<br>May-14-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTQ3MTkwNDdf/KidoodleTV2.0.3AF.apk) |
 | <img src="https://od.lk/s/MzZfNTI3ODQzNjdf/HappyKidsTV.png" width="100"> | Happy Kids TV is an excellent, kids friendly streaming service with multiple age categories and a simple UI for kids to navigate in.<br>**Tablet edition**. | v4.7.1<br>May-16-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTI3ODQxNTJf/HappyKidsMobile4.7.1AF.apk) |
 | <img src="https://od.lk/s/MzZfNTI3ODQzNzNf/kidoodletv.png" width="100"> | Kidoodle TV is an excellent alternative, kids friendly streaming service with multiple age categories and a simple UI for kids to navigate in.<br>**Tablet edition**. | v3.12.12<br>Jun-18-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTQ3MTkwMzRf/kidoodleMobile3.12.12AF.apk) |
+
+# Anime
+
+| App | Description | Version | Download |
+| --- | --- | :---: | :---: |
+| <img src="https://od.lk/s/MzZfNTA4NjI1ODFf/fireAnime.png" width="100"> | FireAnime is an app that offers us a huge collection of Japanese anime. Access loads of seasons and episodes and enjoy watching a wide range of contents. | v3.2.3<br>May-3-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTM3OTcxODBf/FireAnime3.2.3.apk) |
 
 # Live TV
 
@@ -25,7 +31,7 @@
 | <img src="https://od.lk/s/MzZfNDk0Njc4NTVf/tvtap.jpg" width="100"> | TV Tap is another alternative for live TV channels service. | v3.1<br>Apr-13-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTI0NzIyNTdf/TvTapPro3.1.apk) |
 | <img src="https://od.lk/s/MzZfNTIyMTkwNThf/krakentv.png" width="100"> | Kraken TV is yet another alternative for live TV channels service. | v1.5.4<br>Dec-23-2020 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTIyMTkxMDNf/KrakenTV1.5.4.apk) |
 
-# Official Streaming Apps [Ad-free]
+# Official Streaming Services [Ad-free]
 
 | App | Description | Version | Download |
 | --- | --- | :---: | :---: |
@@ -36,6 +42,21 @@
 | <img src="https://od.lk/s/MzZfNTIxNDEwMjhf/magellantv.png" width="100"> | MagellanTV offers the best collection of high-quality documentary programs anywhere. Enjoy great shows on history, science, space, nature and adventure. | v1.1.38<br>May-27-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTQ1MjcyMDlf/MagellanTV1.1.38AF.apk) |
 | <img src="https://od.lk/s/MzZfNDk5NDYwOTlf/redbulltv.png" width="100"> | Red Bull TV: beyond the ordinary live events and videos featuring inspirational stories covering sports, music and lifestyle entertainment. Anytime, anywhere. | v4.5.13.9<br>May-27-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTQ1MjcxNzVf/RedbullTV4.5.13.9AF.apk) |
 
+# Official Stream Aggregators
+
+| App | Description | Version | Download |
+| --- | --- | :---: | :---: |
+| <img src="https://od.lk/s/MzZfNDk5NDU2NzZf/justwatch.png" width="100"> | JustWatch is the easiest way to browse through your favorite movies or tv shows to see if they are available for streaming at any of your favorite video services. | Download from<br>official app<br>Store | <img src="https://od.lk/s/MzZfNTUwMjA0MDlf/playstore.png" width="50"> |
+| <img src="https://od.lk/s/MzZfNDk3MzUwMThf/reelgood.png" width="100"> | Every streaming service in one place, from over 300 free and paid streaming services. Browse, track and watch all your TV shows and movies from one place. | Download from<br>official app<br>Store | <img src="https://od.lk/s/MzZfNTUwMjA0MDlf/playstore.png" width="50"> |
+
+# IPTV
+
+| App | Description | Version | Download |
+| --- | --- | :---: | :---: |
+| <img src="https://od.lk/s/MzZfNDk5NDYxOTlf/tvmate.png" width="100"> | TiviMate is by far the best IPTV player on the market.<br>This version is an older version that is unlocked for premium features. I would recommend paying for the official version if you want to enjoy all the advanced features. | v2.8.0<br>Nov-30-2020 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNDk5NDYyMDBf/TVMatePremium2.8.0.apk) |
+| <img src="https://od.lk/s/MzZfNDk5NDYxOTlf/tvmate.png" width="100"> | **Fire TV Only (Download from Google Play store for GTV/ATV devices)** TiviMate is by far the best IPTV player on the market.<br>This is the official version. Needs TiviMate Companion to pay for it on Fire TV based devices. | v3.7.0<br>Jun-11-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTQ3ODEwNThf/TiviMate3.7.0.apk) |
+| <img src="https://od.lk/s/MzZfNTEyMTAzMjhf/tivimatecompanion.png" width="100"> | **Fire TV Only** Use on Fire TV based devices in order to purchase and manage the 5 licenses included with the payment. | v1.3.5<br>Jun-7-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTQ3MTkxMjlf/TivimateCompanion1.3.5.apk) |
+| <img src="https://od.lk/s/MzZfNDk2Mjk2Mzhf/iptvsmarters.png" width="100"> | If you still prefer not to pay for the IPTV player app, IPTV Smarters is most definitely a great second best! | v3.0.1<br>Jun-7-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTQ3MTkxMTJf/IPTVSmartersPro3.0.1.apk) |
 
 
 <br><br><br>
