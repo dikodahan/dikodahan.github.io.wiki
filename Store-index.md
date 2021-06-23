@@ -23,6 +23,7 @@
 | <img src="https://od.lk/s/MzZfNDk1MDYxNDVf/livenettv.png" width="100"> | Live Net TV is a great live TV channels service with regular updates and a wide range of TV channels from all over the world. | v4.8.6<br>Jun-12-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTQ5MTUyNTBf/LiveNetTV4.8.6.apk) |
 | <img src="https://od.lk/s/MzZfNDk0NjM2ODhf/redboxtv.png" width="100"> | Red Box TV is a great alternative for live TV channels service with regular updates and a wide range of TV channels from all over the world. | v2.2<br>May-24-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTQ3ODExMjZf/RedBoxTV2.2.apk) |
 | <img src="https://od.lk/s/MzZfNDk0Njc4NTVf/tvtap.jpg" width="100"> | TV Tap is another alternative for live TV channels service. | v3.1<br>Apr-13-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTI0NzIyNTdf/TvTapPro3.1.apk) |
+| <img src="https://od.lk/s/MzZfNTIyMTkwNThf/krakentv.png" width="100"> | Kraken TV is yet another alternative for live TV channels service. | v1.5.4<br>Dec-23-2020 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTIyMTkxMDNf/KrakenTV1.5.4.apk) |
 
 
 <br><br><br>
