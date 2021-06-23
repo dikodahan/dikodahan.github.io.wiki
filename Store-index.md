@@ -30,7 +30,12 @@
 | App | Description | Version | Download |
 | --- | --- | :---: | :---: |
 | <img src="https://od.lk/s/MzZfNDk5NDYwNzdf/airytv.png" width="100"> | Airy TV is the entertainment destination for watching 100% Free TV, Movies & Comedy. Stream Anime & Sports, all your entertainment in one place. | v2.10.8<br>May-2-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTM3NjM1MTVf/AiryTV2.10.8AF.apk) |
-| <img src="https://od.lk/s/MzZfNDk5NDYxMDBf/tubitv.png" width="100"> | Airy TV is the entertainment destination for watching 100% Free TV, Movies & Comedy. Stream Anime & Sports, all your entertainment in one place. | v4.13.0<br>Jun-20-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTQ5ODY1MTdf/TubiTV4.13.0AF.apk) |
+| <img src="https://od.lk/s/MzZfNDk5NDYxMDBf/tubitv.png" width="100"> | Tubi TV is 100% legal unlimited streaming, with no credit cards and no subscription required. Watch thousands of hit movies and TV series for free. | v4.13.0<br>Jun-20-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTQ5ODY1MTdf/TubiTV4.13.0AF.apk) |
+| <img src="https://od.lk/s/MzZfNDk5NjI0NjRf/plex.png" width="100"> | Use Plex to stream movies and TV shows, plus 200+ channels of live TV, instantly, without a subscription. Watch live TV and movies anywhere, from any device. | v8.18.2<br>Jun-11-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTQ3ODExNDdf/PlexPremium8.18.2.25850.apk) |
+| <img src="https://od.lk/s/MzZfNDk5OTEyMzJf/xumo.png" width="100"> | XUMO is your destination for free LIVE and on-demand streaming entertainment. Over 190 different channels to choose from. | v2.17.10<br>Jun-1-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTQ2NDA5MjFf/XumoTV2.17.10AF.apk) |
+| <img src="https://od.lk/s/MzZfNTIxNDEwMjhf/magellantv.png" width="100"> | MagellanTV offers the best collection of high-quality documentary programs anywhere. Enjoy great shows on history, science, space, nature and adventure. | v1.1.38<br>May-27-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTQ1MjcyMDlf/MagellanTV1.1.38AF.apk) |
+| <img src="https://od.lk/s/MzZfNDk5NDYwOTlf/redbulltv.png" width="100"> | Red Bull TV: beyond the ordinary live events and videos featuring inspirational stories covering sports, music and lifestyle entertainment. Anytime, anywhere. | v4.5.13.9<br>May-27-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTQ1MjcxNzVf/RedbullTV4.5.13.9AF.apk) |
+
 
 
 <br><br><br>
