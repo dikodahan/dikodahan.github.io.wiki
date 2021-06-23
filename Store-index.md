@@ -58,6 +58,15 @@
 | <img src="https://od.lk/s/MzZfNTEyMTAzMjhf/tivimatecompanion.png" width="100"> | **Fire TV Only** Use on Fire TV based devices in order to purchase and manage the 5 licenses included with the payment. | v1.3.5<br>Jun-7-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTQ3MTkxMjlf/TivimateCompanion1.3.5.apk) |
 | <img src="https://od.lk/s/MzZfNDk2Mjk2Mzhf/iptvsmarters.png" width="100"> | If you still prefer not to pay for the IPTV player app, IPTV Smarters is most definitely a great second best! | v3.0.1<br>Jun-7-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTQ3MTkxMTJf/IPTVSmartersPro3.0.1.apk) |
 
+# Sports
+
+| App | Description | Version | Download |
+| --- | --- | :---: | :---: |
+| <img src="https://od.lk/s/MzZfNTMxODgxMzJf/lepto.png" width="100"> | Lepto provides an extremely simple and easy access to all live sport events as well as access to highlights from multiple recent events. | v1.0<br>Apr-5-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTMxODgwODZf/Lepto1.0AF.apk) |
+| <img src="https://od.lk/s/MzZfNDk0OTQ2NDBf/footballplus.png" width="100"> | A very good alternative for live sport events. | v3.0.1<br>Dec-16-2020 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTAxMjIyNzRf/FootballPlus3.0.1.apk) |
+| <img src="https://od.lk/s/MzZfNDk0OTQ1OThf/sportstv.png" width="100"> | Yet another good alternative for live sport events. | v8.0<br>May-2-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTM3NjQwNzZf/SportTV8AF.apk) |
+| <img src="https://od.lk/s/MzZfNTI2Mjk0NjVf/livesportsstreaming.png" width="100"> | A great streaming service that is focused on US based sport events (NFL, NBA, MLB, NHL, NCAA). | v9.0<br>May-21-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTI2Mjk0Njhf/LiveSportsStreaming9AF.apk) |
+| <img src="https://od.lk/s/MzZfNTI2Mjk3MTVf/usasports.png" width="100"> | A great alternative streaming service that is focused on US based sport events (NFL, NBA, MLB, NHL, NCAA). | v3.0<br>May-21-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTI2Mjk3MjZf/USASports3AF.apk) |
 
 <br><br><br>
 **Downloader custom code is: 43785**
