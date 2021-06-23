@@ -16,6 +16,11 @@
 | <img src="https://od.lk/s/MzZfNTI3ODQzNjdf/HappyKidsTV.png" width="100"> | Happy Kids TV is an excellent, kids friendly streaming service with multiple age categories and a simple UI for kids to navigate in.<br>**Tablet edition**. | v4.7.1<br>Jun-6-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTI3ODQxNTJf/HappyKidsMobile4.7.1AF.apk) |
 | <img src="https://od.lk/s/MzZfNTI3ODQzNzNf/kidoodletv.png" width="100"> | Kidoodle TV is an excellent alternative, kids friendly streaming service with multiple age categories and a simple UI for kids to navigate in.<br>**Tablet edition**. | v3.12.12<br>Jun-6-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTQ3MTkwMzRf/kidoodleMobile3.12.12AF.apk) |
 
+# Live TV
+
+| App | Description | Version | Download |
+| --- | --- | :---: | :---: |
+| <img src="https://od.lk/s/MzZfNTI3ODQzNjdf/HappyKidsTV.png" width="100"> | Happy Kids TV is an excellent, kids friendly streaming service with multiple age categories and a simple UI for kids to navigate in.<br>**TV edition**. | v5.1<br>Jun-6-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTQ4MjU1Nzdf/HappyKidsTV5.1AF.apk) |
 
 
 <br><br><br>
