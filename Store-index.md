@@ -1,8 +1,8 @@
 # Entertainment
 
-[<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTQ3NjE4MzZf/BeeTV2.8.5.apk)
-
 | App | Description | Version | Download |
 | --- | --- | :---: | :---: |
-| git status   | git status     | git status    | <img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50"> |
-| git diff     | git diff       | git diff      | ggg |
+| <img src="https://od.lk/s/MzZfNDk2MDQxNzhf/beetv.jpg" width="100"> | Bee TV provides a simple tile view presentation with integration to all major services along with regular updates. | v2.8.5<br>Jun-5-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTQ3NjE4MzZf/BeeTV2.8.5.apk) |
+| <img src="https://od.lk/s/MzZfNTA4NjUwODRf/cucotv.png" width="100"> | Cuco TV provides a "one-click" style streaming app without the need to deal with choosing streaming sources.<br>Supports both Real-Debrid and Trakt. | v1.1.0<br>Jun-22-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTUwMTA3NzRf/CucoTV1.1.0.apk) |
+| <img src="https://od.lk/s/MzZfNDk2NDgwODdf/CinemaHD.png" width="100"> | Cinema HD is yet another great alternative with a tile view interface with integration to all major services along with regular updates. | v2.3.7.3<br>Jun-11-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTQ2Njk2MTVf/CinemaHD2.3.7.3.apk) |
+| <img src="https://od.lk/s/MzZfNTQ2NDY3MTlf/filmplus.png" width="100"> | Film Plus is yet another great alternative with a tile view interface with integration to all major services along with regular updates. | v1.2.8<br>Jun-4-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTQ3MDEyNzVf/FilmPlus1.2.8.apk) |
