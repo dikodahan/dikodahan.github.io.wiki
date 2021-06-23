@@ -30,6 +30,7 @@
 | App | Description | Version | Download |
 | --- | --- | :---: | :---: |
 | <img src="https://od.lk/s/MzZfNDk5NDYwNzdf/airytv.png" width="100"> | Airy TV is the entertainment destination for watching 100% Free TV, Movies & Comedy. Stream Anime & Sports, all your entertainment in one place. | v2.10.8<br>May-2-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTM3NjM1MTVf/AiryTV2.10.8AF.apk) |
+| <img src="https://od.lk/s/MzZfNDk5NDYxMDBf/tubitv.png" width="100"> | Airy TV is the entertainment destination for watching 100% Free TV, Movies & Comedy. Stream Anime & Sports, all your entertainment in one place. | v4.13.0<br>Jun-20-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTQ5ODY1MTdf/TubiTV4.13.0AF.apk) |
 
 
 <br><br><br>
