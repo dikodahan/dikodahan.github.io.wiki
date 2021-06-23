@@ -4,5 +4,19 @@
 | --- | --- | :---: | :---: |
 | <img src="https://od.lk/s/MzZfNDk2MDQxNzhf/beetv.jpg" width="100"> | Bee TV provides a simple tile view presentation with integration to all major services along with regular updates. | v2.8.5<br>Jun-5-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTQ3NjE4MzZf/BeeTV2.8.5.apk) |
 | <img src="https://od.lk/s/MzZfNTA4NjUwODRf/cucotv.png" width="100"> | Cuco TV provides a "one-click" style streaming app without the need to deal with choosing streaming sources.<br>Supports both Real-Debrid and Trakt. | v1.1.0<br>Jun-22-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTUwMTA3NzRf/CucoTV1.1.0.apk) |
-| <img src="https://od.lk/s/MzZfNDk2NDgwODdf/CinemaHD.png" width="100"> | Cinema HD is yet another great alternative with a tile view interface with integration to all major services along with regular updates. | v2.3.7.3<br>Jun-11-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTQ2Njk2MTVf/CinemaHD2.3.7.3.apk) |
+| <img src="https://od.lk/s/MzZfNDk2NDgwODdf/CinemaHD.png" width="100"> | Cinema HD is another great alternative with a tile view interface with integration to all major services along with regular updates. | v2.3.7.3<br>Jun-11-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTQ2Njk2MTVf/CinemaHD2.3.7.3.apk) |
 | <img src="https://od.lk/s/MzZfNTQ2NDY3MTlf/filmplus.png" width="100"> | Film Plus is yet another great alternative with a tile view interface with integration to all major services along with regular updates. | v1.2.8<br>Jun-4-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTQ3MDEyNzVf/FilmPlus1.2.8.apk) |
+
+# Kids
+
+| App | Description | Version | Download |
+| --- | --- | :---: | :---: |
+| <img src="https://od.lk/s/MzZfNTI3ODQzNjdf/HappyKidsTV.png" width="100"> | Happy Kids TV is an excellent, kids friendly streaming service with multiple age categories and a simple UI for kids to navigate in.<br>**TV edition**. | v5.1<br>Jun-6-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTQ4MjU1Nzdf/HappyKidsTV5.1AF.apk) |
+| <img src="https://od.lk/s/MzZfNTI3ODQzNzNf/kidoodletv.png" width="100"> | Kidoodle TV is an excellent alternative, kids friendly streaming service with multiple age categories and a simple UI for kids to navigate in.<br>**TV edition**. | v2.0.3<br>Jun-6-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTQ3MTkwNDdf/KidoodleTV2.0.3AF.apk) |
+| <img src="https://od.lk/s/MzZfNTI3ODQzNjdf/HappyKidsTV.png" width="100"> | Happy Kids TV is an excellent, kids friendly streaming service with multiple age categories and a simple UI for kids to navigate in.<br>**Tablet edition**. | v4.7.1<br>Jun-6-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTI3ODQxNTJf/HappyKidsMobile4.7.1AF.apk) |
+| <img src="https://od.lk/s/MzZfNTI3ODQzNzNf/kidoodletv.png" width="100"> | Kidoodle TV is an excellent alternative, kids friendly streaming service with multiple age categories and a simple UI for kids to navigate in.<br>**Tablet edition**. | v3.12.12<br>Jun-6-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTQ3MTkwMzRf/kidoodleMobile3.12.12AF.apk) |
+
+
+
+<br><br><br>
+**Downloader custom code is: 43785**
