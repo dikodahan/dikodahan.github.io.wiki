@@ -25,6 +25,12 @@
 | <img src="https://od.lk/s/MzZfNDk0Njc4NTVf/tvtap.jpg" width="100"> | TV Tap is another alternative for live TV channels service. | v3.1<br>Apr-13-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTI0NzIyNTdf/TvTapPro3.1.apk) |
 | <img src="https://od.lk/s/MzZfNTIyMTkwNThf/krakentv.png" width="100"> | Kraken TV is yet another alternative for live TV channels service. | v1.5.4<br>Dec-23-2020 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTIyMTkxMDNf/KrakenTV1.5.4.apk) |
 
+# Official Streaming Apps [Ad-free]
+
+| App | Description | Version | Download |
+| --- | --- | :---: | :---: |
+| <img src="https://od.lk/s/MzZfNDk5NDYwNzdf/airytv.png" width="100"> | Airy TV is the entertainment destination for watching 100% Free TV, Movies & Comedy. Stream Anime & Sports, all your entertainment in one place. | v2.10.8<br>May-2-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTM3NjM1MTVf/AiryTV2.10.8AF.apk) |
+
 
 <br><br><br>
 **Downloader custom code is: 43785**
