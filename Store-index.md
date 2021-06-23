@@ -1,6 +1,6 @@
 # Entertainment
 
-[test](https://od.lk/d/MzZfNTQ3NjE4MzZf/BeeTV2.8.5.apk)
+[<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTQ3NjE4MzZf/BeeTV2.8.5.apk)
 
 | App | Description | Version | Download |
 | --- | --- | :---: | :---: |
