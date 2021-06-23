@@ -68,5 +68,12 @@
 | <img src="https://od.lk/s/MzZfNTI2Mjk0NjVf/livesportsstreaming.png" width="100"> | A great streaming service that is focused on US based sport events (NFL, NBA, MLB, NHL, NCAA). | v9.0<br>May-21-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTI2Mjk0Njhf/LiveSportsStreaming9AF.apk) |
 | <img src="https://od.lk/s/MzZfNTI2Mjk3MTVf/usasports.png" width="100"> | A great alternative streaming service that is focused on US based sport events (NFL, NBA, MLB, NHL, NCAA). | v3.0<br>May-21-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTI2Mjk3MjZf/USASports3AF.apk) |
 
+# Fitness
+
+| App | Description | Version | Download |
+| --- | --- | :---: | :---: |
+| <img src="https://od.lk/s/MzZfNTA4NjI5NDZf/fitify.png" width="100"> | Fitify is your 100% personalized guide to lose weight, burn fat, build muscle strength. With over 900 exercises, your daily workout routines are always fresh, fun effective!<br>Download the app to your phone, create a free account. Then log into the app on your TV with the free account. The TV app is the full premium account at no cost with the free user you created. | v1.14.7<br>Jun-6-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTQ3MDQyNTdf/FitifyPro1.14.7.apk) |
+
+
 <br><br><br>
 **Downloader custom code is: 43785**
