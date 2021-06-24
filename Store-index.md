@@ -126,5 +126,5 @@
 
 
 <br><br><br>
-**Downloader browser plugin custom code: 83927**
+**Downloader browser plugin custom code: 83927**<br>
 **Downloader store custom code is: 43785**
