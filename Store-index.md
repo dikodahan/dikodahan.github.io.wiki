@@ -127,4 +127,5 @@
 
 <br><br><br>
 **Downloader browser plugin custom code: 83927**<br>
-**Downloader store custom code is: 43785**
+**Downloader Github store custom code is: 43785**<br>
+**Downloader GoDaddy store custom code is: 63487**
