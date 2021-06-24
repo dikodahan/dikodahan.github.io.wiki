@@ -76,6 +76,24 @@
 | --- | --- | :---: | :---: |
 | <img src="https://od.lk/s/MzZfNTA4NjI5NDZf/fitify.png" width="100"> | Fitify is your 100% personalized guide to lose weight, burn fat, build muscle strength. With over 900 exercises, your daily workout routines are always fresh, fun effective!<br>Download the app to your phone, create a free account. Then log into the app on your TV with the free account. The TV app is the full premium account at no cost with the free user you created. | v1.14.7<br>Jun-6-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTQ3MDQyNTdf/FitifyPro1.14.7.apk) |
 
+# Israeli Content
+
+| App | Description | Version | Download |
+| --- | --- | :---: | :---: |
+| <img src="https://od.lk/s/MzZfNTE3NTIyNTlf/isratv.png" width="100"> | IsraTV provides unified access app for live Idan+ TV channels, VOD content from the major TV channels in Israel, live sport events and even access to movies and TV shows with Hebrew subtitles in a single click! | v3.9.9<br>Jun-24-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTUwMzQ5OTdf/IsraTV3.9.9.apk) |
+| <img src="https://od.lk/s/MzZfNDk2MjQ5MjFf/sdarot.png" width="100"> | **TV Edition** - Access the famous Sdarot.TV website with a beautiful TV optimized interface. | v1.4.1<br>Feb-4-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNDk1MjQzNDdf/SdarotTV18.apk) |
+| <img src="https://od.lk/s/MzZfNDk0NjM2OTdf/mediabox.png" width="100"> | MediaBox provides a great alternative for IsraTV with unified access to multiple data sources of live TV and streaming content. | v1.0.46<br>Jun-20-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTQ5ODM0OTZf/MediaBox1.0.46.apk) |
+| <img src="https://od.lk/s/MzZfNDk2MjQ5MjFf/sdarot.png" width="100"> | **Tablet Edition** - Access the famous Sdarot.TV website with a beautiful Tablet optimized interface. | v1.3.0<br>May-24-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTI2OTM2ODlf/SdarotTVPhone1.3.0.apk) |
+
+# Gaming
+
+| App | Description | Version | Download |
+| --- | --- | :---: | :---: |
+| <img src="https://od.lk/s/MzZfNTIzMDI5MjRf/antstream.png" width="100"> | MediaBox provides a great alternative for IsraTV with unified access to multiple data sources of live TV and streaming content. | Download from<br>official app<br>Store | <img src="https://od.lk/s/MzZfNTUwMjA0MDlf/playstore.png" width="50"> |
+| <img src="https://od.lk/s/MzZfNDk0NjM2MThf/happychick.jpg" width="100"> | **TV Edition** - Happy Chick emulator will take care of your craving for vintage games. This emulator will enable you to play games from other platforms on your android. | v1.1.8<br>Jan-20-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTA3MzIwNTVf/HappyChickTV1.1.8.apk) |
+| <img src="https://od.lk/s/MzZfNDk0NjM2MThf/happychick.jpg" width="100"> | **Tablet Edition** - Happy Chick emulator will take care of your craving for vintage games. This emulator will enable you to play games from other platforms on your android. | v1.7.22<br>Jan-20-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTA3MzIwMTJf/HappyChickTablet1.7.22.apk) |
+| <img src="https://od.lk/s/MzZfNDk4Njk4MTVf/steamlink.png" width="100"> | The Steam Link app allows you to play your Steam games across all your computers. Just pair a game controller to your computer, connect the computer running Steam on the same local network, and start playing your existing Steam games. | v1.1.78<br>May-3-2021 | [<img src="https://od.lk/s/MzZfNTUwMTgyNjZf/download.png" width="50">](https://od.lk/d/MzZfNTM3ODczMzJf/SteamLink1.1.78%20on%20Dropbox) |
+
 
 <br><br><br>
 **Downloader custom code is: 43785**
