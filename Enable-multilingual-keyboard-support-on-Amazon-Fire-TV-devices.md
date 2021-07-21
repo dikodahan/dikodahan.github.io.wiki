@@ -2,8 +2,8 @@
 
 **FIRST COMMAND**
 
-`ime enable com.liskovsoft.leankeyboard/.ime.LeanbackImeService`
+`ime enable org.liskovsoft.androidtv.rukeyboard/com.liskovsoft.leankeyboard.ime.LeanbackImeService`
 
 **SECOND COMMAND**
 
-`ime set com.liskovsoft.leankeyboard/.ime.LeanbackImeService`
+`ime set org.liskovsoft.androidtv.rukeyboard/com.liskovsoft.leankeyboard.ime.LeanbackImeService`
