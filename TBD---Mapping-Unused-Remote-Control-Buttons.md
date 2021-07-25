@@ -74,12 +74,12 @@ The process to remap a button is different between GTV/ATV based devices and FTV
    1. Once you pressed on the RECORD TRIGGER button on-screen, it will wait for 5 seconds for the trigger button to be recorded. You can press the record trigger button again if you missed it.
 1. Click on the + button at the bottom of the screen > RECORD TRIGGER > press your selected button and trigger type.
 1. Click on ACTIONS at the top of the screen.
-1. **MouseToggle required for next steps!<br>Click on ADD ACTION > select the app you want this trigger to launch, or any other operation you want it to do! > SAVE.
+1. **MouseToggle required for next steps!**<br>Click on ADD ACTION > select the app you want this trigger to launch, or any other operation you want it to do! > SAVE.
    1. You no longer need MouseToggle mode after this.
 1. You can exit back to the home screen and enjoy your new button triggers!
 
 ### Changing the mapping
-* **MouseToggle required for next steps!<br>If you ever need to change the current mapping to a different app, you can launch the Key Mapper app and by clicking on any of you existing mappings, it will enter it's parameters to change it.
-* **MouseToggle required for next steps!<br>If you ever need to complete remove the current mapping to use the button for the intended app, launch the Key Mapper app, press and hold the OK button while hovering over a specific mapping and you will be able to select it and then delete it.
+* **MouseToggle required for next steps!**<br>If you ever need to change the current mapping to a different app, you can launch the Key Mapper app and by clicking on any of you existing mappings, it will enter it's parameters to change it.
+* **MouseToggle required for next steps!**<br>If you ever need to complete remove the current mapping to use the button for the intended app, launch the Key Mapper app, press and hold the OK button while hovering over a specific mapping and you will be able to select it and then delete it.
 ***
 </details>
