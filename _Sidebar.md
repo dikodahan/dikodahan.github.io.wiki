@@ -21,3 +21,4 @@
   * [4.0 Troubleshooting Environment](https://github.com/dikodahan/dikodahan.github.io/wiki/4.0-Troubleshooting-Environment)
     * [4.1 FTV: Advanced Troubleshooting](https://github.com/dikodahan/dikodahan.github.io/wiki/4.1-FTV:-Advanced-Troubleshooting)
     * [4.1 ATV: Advanced Troubleshooting](https://github.com/dikodahan/dikodahan.github.io/wiki/4.1-ATV:-Advanced-Troubleshooting)
+    * [4.2 Supporting Multiple Streaming Devices](https://github.com/dikodahan/dikodahan.github.io/wiki/4.2-Supporting-Multiple-Streaming-Devices)
