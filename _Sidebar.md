@@ -18,7 +18,7 @@
     * [3.4 Change Device Screensaver](https://github.com/dikodahan/dikodahan.github.io/wiki/3.4-Change-screensaver-on-your-device)
     * [3.5 Mapping Unused Remote Control Buttons](https://github.com/dikodahan/dikodahan.github.io/wiki/3.5-Mapping-Unused-Remote-Control-Buttons)
     * [3.6 Replicate Wolf Launcher Configuration](https://github.com/dikodahan/dikodahan.github.io/wiki/3.6-Replicate-Wolf-Launcher-configuration-to-other-devices)
-    * [3.7 Supporting Multiple Streaming Devices](https://github.com/dikodahan/dikodahan.github.io/wiki/4.2-Supporting-Multiple-Streaming-Devices)
+    * [3.7 Supporting Multiple Streaming Devices](https://github.com/dikodahan/dikodahan.github.io/wiki/3.7-Supporting-Multiple-Streaming-Devices)
   * [4.0 Troubleshooting Environment](https://github.com/dikodahan/dikodahan.github.io/wiki/4.0-Troubleshooting-Environment)
     * [4.1 FTV: Advanced Troubleshooting](https://github.com/dikodahan/dikodahan.github.io/wiki/4.1-FTV:-Advanced-Troubleshooting)
     * [4.1 ATV: Advanced Troubleshooting](https://github.com/dikodahan/dikodahan.github.io/wiki/4.1-ATV:-Advanced-Troubleshooting)
