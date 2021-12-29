@@ -5,5 +5,5 @@
 <h2 align="center">Welcome to the DIKO+ guide!</h2>
 
 <p align="center">
-Please follow <a href="https://github.com/dikodahan/dikodahan.github.io/wiki/0.0-Home">this link</a> to kick off your journey.
+Please follow <a href="https://github.com/dikodahan/dikodahan.github.io/wiki/0.0-Introduction">this link</a> to kick off your journey.
 </p>
