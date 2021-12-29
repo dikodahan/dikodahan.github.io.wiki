@@ -1,4 +1,4 @@
-  * [0.0 Home](https://github.com/dikodahan/dikodahan.github.io/wiki/0.0-Home)
+  * [0.0 Introduction](https://github.com/dikodahan/dikodahan.github.io/wiki/0.0-Home)
     * [0.1 Free vs Paid Services](https://github.com/dikodahan/dikodahan.github.io/wiki/0.1-Free-vs-Paid-Services)
   * [1.0 New Device Install](https://github.com/dikodahan/dikodahan.github.io/wiki/1.0-New-Device-Install)
     * [1.1 App Store Usage](https://github.com/dikodahan/dikodahan.github.io/wiki/1.1-App-Store-Usage)
