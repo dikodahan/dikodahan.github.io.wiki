@@ -1,2 +1,2 @@
-### Something not working well?
+### Something not working well with your DIKO+ implementation?
 Make sure to read through [the troubleshooting guide](https://github.com/dikodahan/dikodahan.github.io/wiki/4.0-Troubleshooting-Environment). You will find answers to many of the common issues there.
